@@ -47,11 +47,11 @@ Replace <username> with a name of your choice. Here I assume you use the user na
 
 You will be asked to create and confirm the password.
 
-Restart the mosquito service:
+Restart the mosquitto service:
 
-`sudo systemctl daemon-reload
-sudo systemctl enable mosquitto
-sudo systemctl start mosquitto.service`
+`sudo systemctl daemon-reload`
+`sudo systemctl enable mosquitto`
+`sudo systemctl start mosquitto.service`
 
 Now open Roon, navigate to extensions and click on the Extension Manager.
 
