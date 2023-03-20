@@ -18,25 +18,22 @@ When done:
 
 Enter the following text:
 
-`# Place your local configuration in /etc/mosquitto/conf.d/
-#
-# A full description of the configuration file is at
-# /usr/share/doc/mosquitto/examples/mosquitto.conf.example
-
-user mosquitto
-max_queued_messages 200
-message_size_limit 0
-allow_zero_length_clientid true
-allow_duplicate_messages false
-
-listener 1883
-autosave_interval 900
-autosave_on_changes false
-persistence true
-persistence_file mosquitto.db
-
-allow_anonymous false
-password_file /etc/mosquitto/passwd`
+    # Place your local configuration in /etc/mosquitto/conf.d/
+    #
+    # A full description of the configuration file is at
+    # /usr/share/doc/mosquitto/examples/mosquitto.conf.example
+    user mosquitto
+    max_queued_messages 200
+    message_size_limit 0
+    allow_zero_length_clientid true
+    allow_duplicate_messages false
+    listener 1883
+    autosave_interval 900
+    autosave_on_changes false
+    persistence true
+    persistence_file mosquitto.db
+    allow_anonymous false
+    password_file /etc/mosquitto/passwd
 
 Stop the mosquito service:
 
