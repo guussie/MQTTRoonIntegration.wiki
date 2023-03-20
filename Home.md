@@ -4,11 +4,17 @@ Explanation of how to integrate MQQT with Roon
 
 This file is still work in progress!
 
-Install Mosquito MQTT on Dietpi
+Adapted from: [Installing Mosquitto on DietPi](https://www.richardn.ca/posts/InstallingMosquittoOnDietPi/)
 
-Log into the Dietpi server.
+Log into the DietPi server.
+
+Install Mosquito MQTT on Dietpi through the DietPi Software installation process.
+
+When done:
 
 `cd /etc/mosquitto`
+
+`nano mosquitto.conf`
 
 Enter the following text:
 
@@ -30,9 +36,7 @@ persistence true
 persistence_file mosquitto.db
 
 allow_anonymous false
-password_file /etc/mosquitto/passwd
-
-`
+password_file /etc/mosquitto/passwd`
 
 Stop the mosquito service:
 
